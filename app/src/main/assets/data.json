@@ -1,1 +1,79 @@
-{"updatedAt":"2026-12-30T08:16:00+02:00","wants":[{"criteria":"חדש לגמרי, לא משומש · מידה M או L · בטנת פליז/צמר מבפנים · עד 200 ₪ · אזור המרכז, עד כ־40 ק״מ ממזכרת בתיה · לחבר","id":"coat","listings":[{"condition":"חדש · מידות M ו־L","id":"4502358863427554","location":"מודיעין","note":"בתמונת המוכר רואים בטנת פליז בתוך הכובע. כבר שלחת הודעה למוכר.","priceIls":200,"sellerPhotos":["photos/coat-seller-0.b64"],"title":"מעילי מרום דולפין חדש","url":"https://www.facebook.com/marketplace/item/4502358863427554"}],"productPhoto":"photos/coat-product.b64","status":"מחפש","title":"מעיל מרעום דולפין"},{"criteria":"מוניטור תופים · חייב אחד כזה · תקציב עדיין לא נקבע","id":"pm100","listings":[{"condition":"משומש, מצב טוב","id":"1208145051584018","location":"ראשון לציון","note":"מחיר גמיש לרציניים. אותו מוכר פרסם אותו בספטמבר ב־2,000 ₪. הצעת פתיחה מומלצת: 1,000 ₪, ולא לעבור 1,100 ₪.","priceIls":1300,"sellerPhotos":["photos/pm100-rishon-0.b64","photos/pm100-rishon-1.b64"],"title":"Roland PM-100","url":"https://www.facebook.com/marketplace/item/1208145051584018"},{"condition":"משומש, מצב טוב","id":"2168374477421702","location":"פתח תקווה","note":"פחות משתלם מהמודעה בראשון לציון.","priceIls":1750,"sellerPhotos":["photos/pm100-petah-0.b64","photos/pm100-petah-1.b64"],"title":"Roland PM-100","url":"https://www.facebook.com/marketplace/item/2168374477421702"}],"productPhoto":"photos/pm100-product.b64","status":"נמצא","title":"מגבר Roland PM-100"}]}
+{
+  "updatedAt": "2026-12-30T14:52:00+02:00",
+  "wants": [
+    {
+      "criteria": "חדש לגמרי, לא משומש · מידה M או L · בטנת פליז/צמר מבפנים · עד 200 ₪ · אזור המרכז, עד כ־40 ק״מ ממזכרת בתיה · לחבר",
+      "id": "coat",
+      "listings": [
+        {
+          "condition": "חדש · מידות M ו־L",
+          "id": "4502358863427554",
+          "location": "מודיעין",
+          "note": "בתמונת המוכר רואים בטנת פליז בתוך הכובע. כבר שלחת הודעה למוכר.",
+          "priceIls": 200,
+          "sellerPhotos": [
+            "photos/coat-seller-0.b64"
+          ],
+          "title": "מעילי מרום דולפין חדש",
+          "url": "https://www.facebook.com/marketplace/item/4502358863427554",
+          "distanceFromMazkeretKm": 22,
+          "distanceFromTelAvivKm": 39,
+          "description": "מעילי מרום דולפין חדשים לגמרי, לא היו בשימוש, במידות M ו־L. בתמונת המוכר רואים בטנת פליז בתוך הכובע, אבל המוכר עוד לא אישר שהבטנה קיימת בכל המעיל.",
+          "suggestedOpeningPriceIls": 160,
+          "museNote": "דיל טוב: חדש ב־200 ₪ מול כ־539 ₪ בחנות. כבר שלחת למוכר הודעה, אז אם הוא עונה — תוודא בטנת פליז ומידה, ואל תתמקח קשה; גם 200 ₪ זה מחיר הוגן. אם בכל זאת, פתיחה של 160 ₪.",
+          "draftMessage": "היי, המעיל מרום דולפין עדיין זמין? יש מידה M או L? והאם יש לו בטנת פליז/צמר מבפנים? תודה!"
+        }
+      ],
+      "productPhoto": "photos/coat-product.b64",
+      "status": "מחפש",
+      "title": "מעיל מרעום דולפין"
+    },
+    {
+      "criteria": "מוניטור תופים · חייב אחד כזה · תקציב עדיין לא נקבע",
+      "id": "pm100",
+      "listings": [
+        {
+          "condition": "משומש, מצב טוב",
+          "id": "1208145051584018",
+          "location": "ראשון לציון",
+          "note": "מחיר גמיש לרציניים. אותו מוכר פרסם אותו בספטמבר ב־2,000 ₪. הצעת פתיחה מומלצת: 1,000 ₪, ולא לעבור 1,100 ₪.",
+          "priceIls": 1300,
+          "sellerPhotos": [
+            "photos/pm100-rishon-0.b64",
+            "photos/pm100-rishon-1.b64"
+          ],
+          "title": "Roland PM-100",
+          "url": "https://www.facebook.com/marketplace/item/1208145051584018",
+          "distanceFromMazkeretKm": 18,
+          "distanceFromTelAvivKm": 16,
+          "description": "Roland PM-100 משומש במצב טוב, 1,300 ₪ והמחיר גמיש לרציניים. אותו מוכר פרסם אותו בספטמבר ב־2,000 ₪, אז יש מקום לרדת.",
+          "suggestedOpeningPriceIls": 1000,
+          "museNote": "האופציה הכי טובה כרגע. חדש בחו״ל עולה כ־400$, אז 1,300 ₪ למשומש זה לא מציאה. הייתי פותח ב־1,000 ₪ ולא עובר 1,100 ₪.",
+          "draftMessage": "היי, ה־Roland PM-100 עדיין זמין? אני מחפש אחד כזה. תוכל לעשות 1,000 ₪? אני יכול להגיע לאסוף מראשון לציון. תודה!"
+        },
+        {
+          "condition": "משומש, מצב טוב",
+          "id": "2168374477421702",
+          "location": "פתח תקווה",
+          "note": "פחות משתלם מהמודעה בראשון לציון.",
+          "priceIls": 1750,
+          "sellerPhotos": [
+            "photos/pm100-petah-0.b64",
+            "photos/pm100-petah-1.b64"
+          ],
+          "title": "Roland PM-100",
+          "url": "https://www.facebook.com/marketplace/item/2168374477421702",
+          "distanceFromMazkeretKm": 34,
+          "distanceFromTelAvivKm": 13,
+          "description": "Roland PM-100 משומש במצב טוב בפתח תקווה, 1,750 ₪. המודעה עלתה באוגוסט ועדיין לא נמכרה.",
+          "suggestedOpeningPriceIls": 1000,
+          "museNote": "יקר מדי — יש אחד זהה בראשון לציון ב־1,300 ₪ עם מחיר גמיש. רק כגיבוי, וגם אז לא מעל 1,100 ₪. זה שהמודעה תקועה מאוגוסט עובד לטובתך במשא ומתן.",
+          "draftMessage": "היי, ה־Roland PM-100 עדיין זמין? ראיתי אותו ב־1,750 ₪ — יש לי הצעה דומה ב־1,300 ₪. תוכל לרדת ל־1,000 ₪? תודה!"
+        }
+      ],
+      "productPhoto": "photos/pm100-product.b64",
+      "status": "נמצא",
+      "title": "מגבר Roland PM-100"
+    }
+  ]
+}
