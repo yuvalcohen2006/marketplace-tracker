@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:25:00+02:00",
+  "updatedAt": "2026-12-30T16:30:19+02:00",
   "wants": [
     {
       "criteria": "חדש לגמרי, לא משומש · מידה M או L · בטנת פליז/צמר מבפנים · עד 200 ₪ · אזור המרכז, עד כ־40 ק״מ ממזכרת בתיה · לחבר",
@@ -14,7 +14,7 @@
           "sellerPhotos": [
             "photos/coat-seller-0.b64"
           ],
-          "title": "מעילי מרום דולפין חדש",
+          "title": "מעילי מרום דולפין חדש !",
           "url": "https://www.facebook.com/marketplace/item/4502358863427554",
           "distanceFromMazkeretKm": 22,
           "distanceFromTelAvivKm": 39,
@@ -42,7 +42,7 @@
             "photos/pm100-rishon-0.b64",
             "photos/pm100-rishon-1.b64"
           ],
-          "title": "Roland PM-100",
+          "title": "מגבר/מוניטור לתופים אלקטרוניים Roland PM-100",
           "url": "https://www.facebook.com/marketplace/item/1208145051584018",
           "distanceFromMazkeretKm": 18,
           "distanceFromTelAvivKm": 16,
@@ -61,7 +61,7 @@
             "photos/pm100-petah-0.b64",
             "photos/pm100-petah-1.b64"
           ],
-          "title": "Roland PM-100",
+          "title": " מוניטור תופים  Roland PM-100 ",
           "url": "https://www.facebook.com/marketplace/item/2168374477421702",
           "distanceFromMazkeretKm": 34,
           "distanceFromTelAvivKm": 13,
@@ -79,17 +79,16 @@
       "id": "headphones",
       "title": "אוזניות",
       "status": "נמצא",
-      "criteria": "עד 2,700 ₪ · גיימינג במחשב + מוזיקה · איכות ועומק סאונד מאוד גבוהים · פתוחות, היי־אנד",
+      "criteria": "עד 2,700 ₪ · גיימינג במחשב + מוזיקה · איכות ועומק סאונד מאוד גבוהים · פרימיום בלבד, תמונות מוכר טובות",
       "productPhoto": "photos/hp-lcdx-product.b64",
       "listings": [
         {
           "rank": 1,
           "id": "1909814183526224",
-          "title": "Audeze LCD-X",
+          "title": "Audeze lcd x (latest revision)",
           "priceIls": 2200,
           "location": "גבעתיים",
           "condition": "כמו חדש · שומשו פעמים בודדות",
-          "url": "https://www.facebook.com/marketplace/item/1909814183526224",
           "distanceFromMazkeretKm": 33,
           "distanceFromTelAvivKm": 6,
           "sellerPhotos": [
@@ -97,90 +96,108 @@
             "photos/hp-lcdx-seller-1.b64"
           ],
           "productPhoto": "photos/hp-lcdx-product.b64",
-          "description": "Audeze LCD-X (הגרסה האחרונה), פלנאריות היי־אנד, שומשו פעמים בודדות ומגיעות עם קופסת ההובלה המקורית (Pelican). המוכר אומר שבחנויות בארץ הן כ־4,700 ₪; בחו״ל המחיר הרשמי 1,199$.",
+          "description": "אוזניות פלנאריות High-End של Audeze, הגרסה האחרונה המשופרת. במצב חדש (שומשו פעמים בודדות), מגיעות עם קופסת ההובלה המקורית (Pelican). המוכר אומר שבחנויות בארץ כ־4,700 ₪.",
           "suggestedOpeningPriceIls": 1900,
-          "museNote": "ההמלצה שלי למה שביקשת: העומק והבאס הכי טובים ברשימה, פירוט פלנארי ובמת סאונד רחבה — מצוין למוזיקה וגם לגיימינג (אימג׳ינג טוב). 20 אוהם, אז עובד ישר מהמחשב בלי מגבר, אם כי DAC/מגבר קטן ישדרג. חסרון: כבדות (~600 גרם) לישיבות ארוכות. ב־2,200 ₪ זה חצי ממחיר חנות — דיל חזק. לפתוח ב־1,900 ₪.",
-          "draftMessage": "היי, ה־Audeze LCD-X עדיין זמינות? איזו גרסה בדיוק ומה מצב הכריות? אני מחפש אוזניות לגיימינג ומוזיקה. תוכל לעשות 1,900 ₪? יכול להגיע לגבעתיים לאסוף. תודה!"
+          "museNote": "עדיין ההמלצה הראשונה שלי לגיימינג במחשב + מוזיקה: עומק ובאס פלנארי שאין לאף אלחוטית כאן, במה רחבה ואימג׳ינג מדויק, חוטי = אפס דיליי, 20 אוהם עובד ישר מהמחשב. תמונות מוכר טובות וברורות. חסרון: כבדות (~600 גרם). לפתוח ב־1,900 ₪.",
+          "draftMessage": "היי, ה־Audeze LCD-X עדיין זמינות? מה מצב הכריות? תוכל לעשות 1,900 ₪? יכול להגיע לגבעתיים לאסוף. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/1909814183526224"
         },
         {
           "rank": 2,
-          "id": "3876527632495909",
-          "title": "Beyerdynamic DT 1990 Pro",
-          "priceIls": 1200,
-          "location": "ראשון לציון",
-          "condition": "משומש · כמו חדש",
-          "url": "https://www.facebook.com/marketplace/item/3876527632495909",
-          "distanceFromMazkeretKm": 18,
-          "distanceFromTelAvivKm": 16,
+          "id": "1195632506329709",
+          "title": "אוזניות B&W PX8 S2",
+          "priceIls": 2000,
+          "location": "נהריה",
+          "condition": "חדש · באריזה, באחריות",
+          "distanceFromMazkeretKm": 165,
+          "distanceFromTelAvivKm": 125,
           "sellerPhotos": [
-            "photos/hp-dt1990-seller-0.b64",
-            "photos/hp-dt1990-seller-1.b64"
+            "photos/hp-px8s2-seller-0.b64"
           ],
-          "productPhoto": "photos/hp-dt1990-product.b64",
-          "description": "Beyerdynamic DT 1990 Pro MkI פתוחות, 250 אוהם, כמו חדשות. דגם סטודיו רפרנס עם דרייברי Tesla, הפרדת כלים ותמונת סטריאו רחבה. חדשות עלו כ־599$.",
-          "suggestedOpeningPriceIls": 1000,
-          "museNote": "הכי טובות לגיימינג תחרותי ברשימה: אימג׳ינג חד ובמה רחבה, שומעים בדיוק מאיפה בא כל צעד. למוזיקה הן אנליטיות ובהירות — הטרבל יכול לעייף. 250 אוהם, אז מומלץ מגבר/DAC קטן למחשב. ב־1,200 ₪ וקרוב אליך זו עסקה מצוינת. לפתוח ב־1,000 ₪.",
-          "draftMessage": "היי, ה־DT 1990 Pro עדיין זמינות? מה מצב הכריות והכבלים, ויש את שתי סוגי הכריות? תוכל לעשות 1,000 ₪? אני יכול להגיע לראשון לציון. תודה!"
+          "productPhoto": "photos/hp-px8s2-product.b64",
+          "description": "Bowers & Wilkins Px8 S2 חדשות באריזה, ללא שימוש, עדיין באחריות. הדגם החדש והבכיר של B&W (מחיר רשמי בחו״ל 799$).",
+          "suggestedOpeningPriceIls": 1800,
+          "museNote": "זו המציאה האמיתית: Px8 S2 חדשות באריזה ב־2,000 ₪ — זולות יותר מה־Px8 הרגילות שראית ב־2,650 ₪, ודגם חדש וטוב יותר. סאונד עשיר ועמוק, ANC מצוין, עור נאפה. לגיימינג: אלחוטי = דיליי קטן, אבל אפשר חוטי ב־USB-C. החסרון היחיד: נהריה רחוקה — שווה לשאול על משלוח. לפתוח ב־1,800 ₪.",
+          "draftMessage": "היי, ה־B&W PX8 S2 עדיין זמינות? הן סגורות באריזה עם אחריות? אני ממזכרת בתיה — יש אפשרות למשלוח? תוכל לעשות 1,800 ₪? תודה!",
+          "url": "https://www.facebook.com/marketplace/item/1195632506329709"
         },
         {
           "rank": 3,
-          "id": "39570962805883615",
-          "title": "Sennheiser HD 660S2",
-          "priceIls": 1450,
-          "location": "כפר סבא",
-          "condition": "משומש · מצב מצוין",
-          "url": "https://www.facebook.com/marketplace/item/39570962805883615",
-          "distanceFromMazkeretKm": 55,
-          "distanceFromTelAvivKm": 22,
+          "id": "1984305165578641",
+          "title": "B&o H95 חדשות",
+          "priceIls": 2500,
+          "location": "חולון",
+          "condition": "חדש · שומשו אולי פעמיים",
+          "distanceFromMazkeretKm": 28,
+          "distanceFromTelAvivKm": 8,
           "sellerPhotos": [
-            "photos/hp-hd660s2-seller-0.b64",
-            "photos/hp-hd660s2-seller-1.b64"
+            "photos/hp-h95-seller-0.b64",
+            "photos/hp-h95-seller-1.b64"
           ],
-          "productPhoto": "photos/hp-hd660s2-product.b64",
-          "description": "Sennheiser HD 660S2 שמורות, שימוש ביתי, עם כבל 6.35 מ״מ, כבל מאוזן 4.4 מ״מ ומתאם. איסוף מכפר סבא או תל אביב. חדשות כ־599$.",
-          "suggestedOpeningPriceIls": 1200,
-          "museNote": "הכי נעימות למוזיקה לאורך זמן: חמות, באס עמוק יותר מה־HD 650, ווקאל מצוין. אבל הבמה אינטימית יחסית — פחות עומק ופחות אימג׳ינג לגיימינג מה־LCD-X וה־DT 1990. 300 אוהם, צריך מגבר. שים לב: בתמונת המוכר הכריות נראות חומות — לוודא שזה באמת 660S2 ולא 650. לפתוח ב־1,200 ₪.",
-          "draftMessage": "היי, ה־HD 660S2 עדיין זמינות? אפשר תמונה של הכיתוב על האוזניות לוודא דגם, ומה מצב הכריות? תוכל לעשות 1,200 ₪? תודה!"
+          "productPhoto": "photos/hp-h95-product.b64",
+          "description": "Bang & Olufsen Beoplay H95, שומשו אולי פעמיים, במצב חדש. דגם הדגל של B&O (800$ בחו״ל), עם קייס האלומיניום המקורי.",
+          "suggestedOpeningPriceIls": 2200,
+          "museNote": "פרימיום אמיתי: בנייה וחומרים ברמה הכי גבוהה, סאונד נקי ומאוזן עם במה יפה, ANC חזק, תמונות מוכר מצוינות. לגיימינג אלחוטי יש דיליי, ואין חיבור USB-audio כמו ב־Bathys. ב־2,500 ₪ קרוב לתקציב — לפתוח ב־2,200 ₪.",
+          "draftMessage": "היי, ה־B&O H95 עדיין זמינות? מה מצב הכריות והסוללה, ויש קבלה/אחריות? תוכל לעשות 2,200 ₪? יכול להגיע לחולון. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/1984305165578641"
         },
         {
           "rank": 4,
-          "id": "1583589793259525",
-          "title": "Focal Elex",
-          "priceIls": 999,
-          "location": "ירושלים",
+          "id": "846181938522736",
+          "title": "focal bathys",
+          "priceIls": 2400,
+          "location": "תל אביב - יפו",
           "condition": "משומש · כמו חדש",
-          "url": "https://www.facebook.com/marketplace/item/1583589793259525",
-          "distanceFromMazkeretKm": 55,
-          "distanceFromTelAvivKm": 65,
+          "distanceFromMazkeretKm": 35,
+          "distanceFromTelAvivKm": 3,
           "sellerPhotos": [
-            "photos/hp-elex-seller-0.b64",
-            "photos/hp-elex-seller-1.b64"
+            "photos/hp-bathys-seller-0.b64"
           ],
-          "productPhoto": "photos/hp-elex-product.b64",
-          "description": "Focal Elex במצב מצוין, עם קופסה מקורית, שני כבלים (מאוזן ורגיל), מתאם וניירת. המודעה מאוגוסט ועדיין לא נמכרה.",
-          "suggestedOpeningPriceIls": 850,
-          "museNote": "פאנץ׳ דינמי מעולה למוזיקה — באס הדוק וחי, קל להנעה מהמחשב בלי מגבר. הבמה צנועה יחסית, אז לגיימינג פחות מרשימה מהשניים הראשונים. מודעה תקועה מאוגוסט = כוח מיקוח. לפתוח ב־850 ₪.",
-          "draftMessage": "היי, ה־Focal Elex עדיין זמינות? מה מצב הכריות והקשת? תוכל לעשות 850 ₪? תודה!"
+          "productPhoto": "photos/hp-bathys-product.b64",
+          "description": "Focal Bathys במצב מעולה, עם הקייס המקורי. אוזניות ה־ANC האודיופיליות של Focal (799$ בחו״ל).",
+          "suggestedOpeningPriceIls": 2100,
+          "museNote": "האלחוטיות הכי \"אודיופיליות\" כאן אחרי ה־Px8 S2: סאונד Focal דינמי ומפורט, ויתרון גדול לגיימינג — חיבור USB-C עם DAC פנימי 24-bit, כלומר חוטי בלי דיליי ובלי מגבר. ANC טוב אבל לא ברמת סוני. לפתוח ב־2,100 ₪.",
+          "draftMessage": "היי, ה־Focal Bathys עדיין זמינות? מה מצב הכריות והסוללה, ויש קבלה? תוכל לעשות 2,100 ₪? יכול להגיע לתל אביב. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/846181938522736"
         },
         {
           "rank": 5,
-          "id": "1647879520338768",
-          "title": "Sennheiser HD 650 (סגורות באריזה)",
-          "priceIls": 1100,
-          "location": "פתח תקווה",
-          "condition": "חדש · אריזה סגורה",
-          "url": "https://www.facebook.com/marketplace/item/1647879520338768",
-          "distanceFromMazkeretKm": 34,
-          "distanceFromTelAvivKm": 13,
+          "id": "1113993514851231",
+          "title": "למכירה  x PX8 Bowers & Wilkins × McLaren Edition 🏎️�",
+          "priceIls": 2685,
+          "location": "בת ים",
+          "condition": "חדש · סגור באריזה",
+          "distanceFromMazkeretKm": 30,
+          "distanceFromTelAvivKm": 10,
           "sellerPhotos": [
-            "photos/hp-hd650-seller-0.b64",
-            "photos/hp-hd650-seller-1.b64"
+            "photos/hp-px8mclaren-seller-0.b64"
           ],
-          "productPhoto": "photos/hp-hd650-product.b64",
-          "description": "Sennheiser HD 650 חדשות לגמרי באריזה סגורה שלא נפתחה. המוכר אומר שבחנויות בארץ כ־1,600 ₪ ומעלה. המודעה מאוקטובר.",
-          "suggestedOpeningPriceIls": 950,
-          "museNote": "קלאסיקה חמה ונעימה למוזיקה, ובאריזה סגורה ב־1,100 ₪ זה מחיר טוב. אבל במה צרה ועומק מוגבל לגיימינג, ו־300 אוהם דורש מגבר. מתאימה אם מוזיקה חשובה לך יותר מהגיימינג. לפתוח ב־950 ₪.",
-          "draftMessage": "היי, ה־HD 650 עדיין זמינות והאריזה באמת סגורה? תוכל לעשות 950 ₪? יכול להגיע לפתח תקווה. תודה!"
+          "productPhoto": "photos/hp-px8mclaren-product.b64",
+          "description": "Bowers & Wilkins Px8 McLaren Edition חדשות לחלוטין, לא נפתחו מעולם, סגורות באריזה המקורית. מהדורה מיוחדת בגווני McLaren.",
+          "suggestedOpeningPriceIls": 2400,
+          "museNote": "זו כנראה ה־Px8 שראית ב־2,650 ₪ (כאן 2,685 ₪, סגורה באריזה בבת ים). אוזניות מעולות — אבל שים לב: ה־Px8 S2 החדשות בנהריה עולות 2,000 ₪ והן דגם חדש וטוב יותר. זו שווה רק אם המהדורה המיוחדת והקרבה חשובות לך. לפתוח ב־2,400 ₪.",
+          "draftMessage": "היי, ה־Px8 McLaren עדיין זמינות וסגורות באריזה? תוכל לעשות 2,400 ₪? יכול להגיע לבת ים לאסוף. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/1113993514851231"
+        },
+        {
+          "rank": 6,
+          "id": "2224317651510020",
+          "title": "Sennheiser HD 490 PRO +FiiO K7 מטורפות למיקסינג+אולפן+גיימינג רמה הכי גבוה שיש כחדש!!",
+          "priceIls": 1700,
+          "location": "מודיעין-מכבים-רעות",
+          "condition": "כחדש · סט עם מגבר",
+          "distanceFromMazkeretKm": 22,
+          "distanceFromTelAvivKm": 39,
+          "sellerPhotos": [
+            "photos/hp-hd490-seller-0.b64",
+            "photos/hp-hd490-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-hd490-product.b64",
+          "description": "סט: Sennheiser HD 490 PRO פתוחות + מגבר/DAC FiiO K7, שמורים כחדשים, עם שתי סוגי כריות. המחיר גמיש מעט לרציניים.",
+          "suggestedOpeningPriceIls": 1500,
+          "museNote": "הסט הכי שלם לגיימינג במחשב: אוזניות אולפן פתוחות קלות ונוחות לישיבות ארוכות, אימג׳ינג חד, ובא עם DAC/מגבר רציני — לא צריך לקנות כלום נוסף. פחות עומק באס מה־LCD-X. קרוב אליך במודיעין. לפתוח ב־1,500 ₪.",
+          "draftMessage": "היי, הסט HD 490 PRO + FiiO K7 עדיין זמין? הכל תקין ויש את שתי סוגי הכריות? תוכל לעשות 1,500 ₪? יכול להגיע למודיעין. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/2224317651510020"
         }
       ]
     }
