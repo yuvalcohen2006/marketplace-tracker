@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מעקבי מרקטפלייס</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#fff;color:#111}
+header{padding:28px 20px 8px;font-size:28px;font-weight:800;letter-spacing:-.5px}
+.sub{padding:0 20px 14px;color:#8a8a8e;font-size:13px}
+.row{display:flex;align-items:center;gap:14px;margin:10px 16px;padding:12px;border-radius:24px;background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.06);box-shadow:0 8px 28px rgba(0,0,0,.07),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(1.6);cursor:pointer}
+.row img{width:72px;height:72px;object-fit:cover;border-radius:18px;background:#f2f2f7}
+.row .t{font-size:17px;font-weight:700}
+.row .p{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.row .l{color:#8a8a8e;font-size:14px}
+.grow{flex:1}
+.chev{color:#c7c7cc;font-size:22px}
+#detail{display:none;padding:0 16px 40px}
+.back{margin:14px 0;border:1px solid rgba(0,0,0,.07);background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 4px 16px rgba(0,0,0,.08),inset 0 1px 0 #fff;border-radius:999px;padding:9px 18px;font-size:15px;font-weight:600;cursor:pointer}
+.square{position:relative;width:100%;max-width:520px;aspect-ratio:1;margin:6px auto;border-radius:26px;overflow:hidden;background:#f2f2f7;touch-action:none;user-select:none}
+.square img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#prodImg{clip-path:inset(0 0 0 50%)}
+#line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:rgba(255,255,255,.95);box-shadow:0 0 10px rgba(0,0,0,.35);transform:translateX(-1px)}
+#handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(10px) saturate(1.8);box-shadow:0 4px 18px rgba(0,0,0,.25),inset 0 1px 0 #fff;display:flex;align-items:center;justify-content:center;font-size:15px;color:#333}
+.tag{position:absolute;top:12px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);font-size:12px;font-weight:700}
+.tag.l{left:12px}.tag.r{right:12px}
+.dots{text-align:center;margin:12px 0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d1d1d6;margin:0 4px;cursor:pointer}
+.dot.on{background:#111}
+h2{font-size:24px;margin:14px 4px 2px}
+.price{font-size:34px;font-weight:800;letter-spacing:-1px;margin:0 4px}
+.meta{color:#636366;margin:6px 4px;line-height:1.55;font-size:15px}
+.open{display:block;text-align:center;margin:18px 4px;padding:15px;border-radius:999px;background:rgba(0,122,255,.85);color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 8px 24px rgba(0,122,255,.35),inset 0 1px 0 rgba(255,255,255,.5);backdrop-filter:blur(12px)}
+.other{margin:10px 4px;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.06);box-shadow:0 6px 20px rgba(0,0,0,.06);cursor:pointer}
+.other b{font-size:17px}
+</style>
+</head>
+<body>
+<div id="listView">
+<header>מעקבי מרקטפלייס</header>
+<div class="sub" id="updated"></div>
+<div id="rows"></div>
+</div>
+<div id="detail"></div>
+<script>
+const REMOTE="https://raw.githubusercontent.com/yuvalcohen2006/marketplace-tracker/main/data/";
+let DATA=null,BASE="",photoCache={};
+async function fetchJSON(url){const r=await fetch(url,{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
+async function load(){
+  try{DATA=await fetchJSON(REMOTE+"data.json");BASE=REMOTE;}
+  catch(e){DATA=await fetchJSON("data.json");BASE="";}
+  render();
+}
+async function photo(path){
+  if(!path)return "";
+  if(photoCache[path])return photoCache[path];
+  try{
+    const r=await fetch(BASE+path,{cache:"no-store"});
+    if(!r.ok)throw 0;
+    const t=(await r.text()).trim();
+    return photoCache[path]="data:image/jpeg;base64,"+t;
+  }catch(e){
+    try{const r=await fetch(path);const t=(await r.text()).trim();return photoCache[path]="data:image/jpeg;base64,"+t;}catch(_){return ""}
+  }
+}
+const best=w=>[...(w.listings||[])].sort((a,b)=>(a.priceIls??1e12)-(b.priceIls??1e12))[0];
+const fmt=n=>n==null?"—":n.toLocaleString("he-IL")+" ₪";
+async function render(){
+  document.getElementById("updated").textContent=DATA.updatedAt?"עודכן "+new Date(DATA.updatedAt).toLocaleString("he-IL"):"";
+  const rows=document.getElementById("rows");rows.innerHTML="";
+  for(const w of DATA.wants){
+    const b=best(w);const d=document.createElement("div");d.className="row";
+    d.innerHTML='<img alt=""><div class="grow"><div class="t"></div><div class="l"></div></div><div class="p"></div><div class="chev">‹</div>';
+    d.querySelector(".t").textContent=w.title;
+    d.querySelector(".l").textContent=b?b.location:"מחפש…";
+    d.querySelector(".p").textContent=b?fmt(b.priceIls):"";
+    d.onclick=()=>detail(w,b,0);
+    rows.appendChild(d);
+    const src=b&&b.sellerPhotos&&b.sellerPhotos[0]?await photo(b.sellerPhotos[0]):await photo(w.productPhoto);
+    if(src)d.querySelector("img").src=src;
+  }
+}
+async function detail(w,b,idx){
+  document.getElementById("listView").style.display="none";
+  const el=document.getElementById("detail");el.style.display="block";
+  const sellers=(b&&b.sellerPhotos)||[];
+  el.innerHTML='<button class="back">› חזרה</button>'+
+    '<div class="square" id="sq"><img id="sellImg" alt=""><img id="prodImg" alt="">'+
+    '<span class="tag l">מוכר</span><span class="tag r">מוצר</span><div id="line"></div><div id="handle">⇄</div></div>'+
+    '<div class="dots"></div><h2></h2><div class="price"></div><div class="meta"></div>'+
+    (b?'<a class="open" target="_blank" rel="noopener">פתח מודעה</a>':"")+'<div id="others"></div>';
+  el.querySelector(".back").onclick=()=>{el.style.display="none";document.getElementById("listView").style.display="block";};
+  el.querySelector("h2").textContent=w.title;
+  el.querySelector(".price").textContent=b?fmt(b.priceIls):"מחפש…";
+  el.querySelector(".meta").textContent=[b?b.location+" · "+b.condition:"",w.criteria,b?b.note:""].filter(Boolean).join("\n");
+  el.querySelector(".meta").style.whiteSpace="pre-line";
+  if(b)el.querySelector(".open").href=b.url;
+  const sq=el.querySelector("#sq"),sell=el.querySelector("#sellImg"),prod=el.querySelector("#prodImg"),
+        line=el.querySelector("#line"),handle=el.querySelector("#handle");
+  async function setSeller(i){
+    idx=i;
+    sell.src=sellers[i]?await photo(sellers[i]):await photo(w.productPhoto);
+    el.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("on",j===i));
+  }
+  prod.src=await photo(w.productPhoto);
+  const dots=el.querySelector(".dots");
+  sellers.forEach((_,i)=>{const s=document.createElement("span");s.className="dot";s.onclick=()=>setSeller(i);dots.appendChild(s);});
+  await setSeller(Math.min(idx,Math.max(0,sellers.length-1)));
+  function move(clientX){
+    const r=sq.getBoundingClientRect();
+    let p=(clientX-r.left)/r.width;p=Math.max(.02,Math.min(.98,p));
+    prod.style.clipPath="inset(0 0 0 "+(p*100)+"%)";
+    line.style.left=(p*100)+"%";handle.style.left=(p*100)+"%";
+  }
+  let drag=false;
+  sq.addEventListener("pointerdown",e=>{drag=true;sq.setPointerCapture(e.pointerId);move(e.clientX);});
+  sq.addEventListener("pointermove",e=>{if(drag)move(e.clientX);});
+  sq.addEventListener("pointerup",()=>drag=false);
+  const others=el.querySelector("#others");
+  (w.listings||[]).filter(x=>x!==b).forEach(o=>{
+    const d=document.createElement("div");d.className="other";
+    d.innerHTML="<b></b> · <span></span>";
+    d.querySelector("b").textContent=fmt(o.priceIls);
+    d.querySelector("span").textContent=o.location+" · "+o.condition;
+    d.onclick=()=>detail(w,o,0);
+    others.appendChild(d);
+  });
+  window.scrollTo(0,0);
+}
+load();
+</script>
+</body>
+</html>
