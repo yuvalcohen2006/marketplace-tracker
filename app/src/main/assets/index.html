@@ -44,7 +44,13 @@ textarea{width:100%;min-height:96px;resize:vertical;border:1px solid rgba(0,0,0,
 .open{display:block;width:calc(100% - 8px);text-align:center;margin:14px 4px 0;padding:15px;border:none;border-radius:999px;background:rgba(0,122,255,.85);color:#fff;font-weight:700;font-size:16px;font-family:inherit;cursor:pointer;box-shadow:0 8px 24px rgba(0,122,255,.35),inset 0 1px 0 rgba(255,255,255,.5);backdrop-filter:blur(12px)}
 .hint{text-align:center;color:#8a8a8e;font-size:12px;margin:8px 4px 0}
 .other{margin:10px 4px;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.06);box-shadow:0 6px 20px rgba(0,0,0,.06);cursor:pointer}
+.other{display:flex;align-items:center;gap:12px}
+.other img{width:56px;height:56px;object-fit:cover;border-radius:14px;background:#f2f2f7}
+.other .ot{font-weight:700;font-size:15px}
+.other .ol{color:#8a8a8e;font-size:13px}
 .other b{font-size:17px}
+.othersh{margin:22px 6px 4px;font-size:15px;font-weight:800}
+.rank{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(0,122,255,.12);color:#007aff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -75,16 +81,16 @@ async function photo(path){
     try{const r=await fetch(path);const t=(await r.text()).trim();return photoCache[path]="data:image/jpeg;base64,"+t;}catch(_){return ""}
   }
 }
-const best=w=>[...(w.listings||[])].sort((a,b)=>(a.priceIls??1e12)-(b.priceIls??1e12))[0];
+const best=w=>[...(w.listings||[])].sort((a,b)=>((a.rank??99)-(b.rank??99))||((a.priceIls??1e12)-(b.priceIls??1e12)))[0];
 const fmt=n=>n==null?"—":n.toLocaleString("he-IL")+" ₪";
 async function render(){
-  document.getElementById("updated").textContent=DATA.updatedAt?"עודכן "+new Date(DATA.updatedAt).toLocaleString("he-IL"):"";
+  document.getElementById("updated").textContent=DATA.updatedAt?"עודכן לאחרונה: "+new Date(DATA.updatedAt).toLocaleString("he-IL",{day:"numeric",month:"numeric",year:"numeric",hour:"2-digit",minute:"2-digit"}):"";
   const rows=document.getElementById("rows");rows.innerHTML="";
   for(const w of DATA.wants){
     const b=best(w);const d=document.createElement("div");d.className="row";
     d.innerHTML='<img alt=""><div class="grow"><div class="t"></div><div class="l"></div></div><div class="p"></div><div class="chev">‹</div>';
     d.querySelector(".t").textContent=w.title;
-    d.querySelector(".l").textContent=b?b.location:"מחפש…";
+    d.querySelector(".l").textContent=b?((b.title&&b.title!==w.title?b.title+" · ":"")+b.location+((w.listings||[]).length>1?" · "+w.listings.length+" אפשרויות":"")):"מחפש…";
     d.querySelector(".p").textContent=b?fmt(b.priceIls):"";
     d.onclick=()=>detail(w,b,0);
     rows.appendChild(d);
@@ -104,7 +110,7 @@ async function detail(w,b,idx){
     '<button class="open" id="sendBtn">העתק ופתח מודעה</button>'+
     '<div class="hint">ההודעה תועתק — הדבק אותה בצ׳אט עם המוכר במרקטפלייס</div>':"")+'<div id="others"></div>';
   el.querySelector(".back").onclick=()=>{el.style.display="none";document.getElementById("listView").style.display="block";};
-  el.querySelector("h2").textContent=w.title;
+  el.querySelector("h2").textContent=(b&&b.title)||w.title;
   el.querySelector(".price").textContent=b?fmt(b.priceIls):"מחפש…";
   const info=el.querySelector(".info");
   const rows=[];
@@ -143,7 +149,7 @@ async function detail(w,b,idx){
     sell.src=sellers[i]?await photo(sellers[i]):await photo(w.productPhoto);
     el.querySelectorAll(".dot").forEach((d,j)=>d.classList.toggle("on",j===i));
   }
-  prod.src=await photo(w.productPhoto);
+  prod.src=await photo((b&&b.productPhoto)||w.productPhoto);
   const dots=el.querySelector(".dots");
   sellers.forEach((_,i)=>{const s=document.createElement("span");s.className="dot";s.onclick=()=>setSeller(i);dots.appendChild(s);});
   await setSeller(Math.min(idx,Math.max(0,sellers.length-1)));
@@ -158,14 +164,20 @@ async function detail(w,b,idx){
   sq.addEventListener("pointermove",e=>{if(drag)move(e.clientX);});
   sq.addEventListener("pointerup",()=>drag=false);
   const others=el.querySelector("#others");
-  (w.listings||[]).filter(x=>x!==b).forEach(o=>{
+  const rest=[...(w.listings||[])].filter(x=>x!==b).sort((a,c)=>((a.rank??99)-(c.rank??99))||((a.priceIls??1e12)-(c.priceIls??1e12)));
+  if(rest.length){const h=document.createElement("div");h.className="othersh";h.textContent="אפשרויות נוספות";others.appendChild(h);}
+  for(const o of rest){
     const d=document.createElement("div");d.className="other";
-    d.innerHTML="<b></b> · <span></span>";
+    d.innerHTML='<div class="rank"></div><img alt=""><div class="grow"><div class="ot"></div><div class="ol"></div></div><b></b><div class="chev">‹</div>';
+    d.querySelector(".rank").textContent=o.rank??"·";
+    d.querySelector(".ot").textContent=o.title||w.title;
+    d.querySelector(".ol").textContent=o.location+(o.condition?" · "+o.condition:"");
     d.querySelector("b").textContent=fmt(o.priceIls);
-    d.querySelector("span").textContent=o.location+" · "+o.condition;
     d.onclick=()=>detail(w,o,0);
     others.appendChild(d);
-  });
+    const src=o.sellerPhotos&&o.sellerPhotos[0]?await photo(o.sellerPhotos[0]):await photo(o.productPhoto||w.productPhoto);
+    if(src)d.querySelector("img").src=src;
+  }
   window.scrollTo(0,0);
 }
 load();

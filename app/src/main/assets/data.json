@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:52:00+02:00",
+  "updatedAt": "2026-12-30T16:25:00+02:00",
   "wants": [
     {
       "criteria": "חדש לגמרי, לא משומש · מידה M או L · בטנת פליז/צמר מבפנים · עד 200 ₪ · אזור המרכז, עד כ־40 ק״מ ממזכרת בתיה · לחבר",
@@ -74,6 +74,115 @@
       "productPhoto": "photos/pm100-product.b64",
       "status": "נמצא",
       "title": "מגבר Roland PM-100"
+    },
+    {
+      "id": "headphones",
+      "title": "אוזניות",
+      "status": "נמצא",
+      "criteria": "עד 2,700 ₪ · גיימינג במחשב + מוזיקה · איכות ועומק סאונד מאוד גבוהים · פתוחות, היי־אנד",
+      "productPhoto": "photos/hp-lcdx-product.b64",
+      "listings": [
+        {
+          "rank": 1,
+          "id": "1909814183526224",
+          "title": "Audeze LCD-X",
+          "priceIls": 2200,
+          "location": "גבעתיים",
+          "condition": "כמו חדש · שומשו פעמים בודדות",
+          "url": "https://www.facebook.com/marketplace/item/1909814183526224",
+          "distanceFromMazkeretKm": 33,
+          "distanceFromTelAvivKm": 6,
+          "sellerPhotos": [
+            "photos/hp-lcdx-seller-0.b64",
+            "photos/hp-lcdx-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-lcdx-product.b64",
+          "description": "Audeze LCD-X (הגרסה האחרונה), פלנאריות היי־אנד, שומשו פעמים בודדות ומגיעות עם קופסת ההובלה המקורית (Pelican). המוכר אומר שבחנויות בארץ הן כ־4,700 ₪; בחו״ל המחיר הרשמי 1,199$.",
+          "suggestedOpeningPriceIls": 1900,
+          "museNote": "ההמלצה שלי למה שביקשת: העומק והבאס הכי טובים ברשימה, פירוט פלנארי ובמת סאונד רחבה — מצוין למוזיקה וגם לגיימינג (אימג׳ינג טוב). 20 אוהם, אז עובד ישר מהמחשב בלי מגבר, אם כי DAC/מגבר קטן ישדרג. חסרון: כבדות (~600 גרם) לישיבות ארוכות. ב־2,200 ₪ זה חצי ממחיר חנות — דיל חזק. לפתוח ב־1,900 ₪.",
+          "draftMessage": "היי, ה־Audeze LCD-X עדיין זמינות? איזו גרסה בדיוק ומה מצב הכריות? אני מחפש אוזניות לגיימינג ומוזיקה. תוכל לעשות 1,900 ₪? יכול להגיע לגבעתיים לאסוף. תודה!"
+        },
+        {
+          "rank": 2,
+          "id": "3876527632495909",
+          "title": "Beyerdynamic DT 1990 Pro",
+          "priceIls": 1200,
+          "location": "ראשון לציון",
+          "condition": "משומש · כמו חדש",
+          "url": "https://www.facebook.com/marketplace/item/3876527632495909",
+          "distanceFromMazkeretKm": 18,
+          "distanceFromTelAvivKm": 16,
+          "sellerPhotos": [
+            "photos/hp-dt1990-seller-0.b64",
+            "photos/hp-dt1990-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-dt1990-product.b64",
+          "description": "Beyerdynamic DT 1990 Pro MkI פתוחות, 250 אוהם, כמו חדשות. דגם סטודיו רפרנס עם דרייברי Tesla, הפרדת כלים ותמונת סטריאו רחבה. חדשות עלו כ־599$.",
+          "suggestedOpeningPriceIls": 1000,
+          "museNote": "הכי טובות לגיימינג תחרותי ברשימה: אימג׳ינג חד ובמה רחבה, שומעים בדיוק מאיפה בא כל צעד. למוזיקה הן אנליטיות ובהירות — הטרבל יכול לעייף. 250 אוהם, אז מומלץ מגבר/DAC קטן למחשב. ב־1,200 ₪ וקרוב אליך זו עסקה מצוינת. לפתוח ב־1,000 ₪.",
+          "draftMessage": "היי, ה־DT 1990 Pro עדיין זמינות? מה מצב הכריות והכבלים, ויש את שתי סוגי הכריות? תוכל לעשות 1,000 ₪? אני יכול להגיע לראשון לציון. תודה!"
+        },
+        {
+          "rank": 3,
+          "id": "39570962805883615",
+          "title": "Sennheiser HD 660S2",
+          "priceIls": 1450,
+          "location": "כפר סבא",
+          "condition": "משומש · מצב מצוין",
+          "url": "https://www.facebook.com/marketplace/item/39570962805883615",
+          "distanceFromMazkeretKm": 55,
+          "distanceFromTelAvivKm": 22,
+          "sellerPhotos": [
+            "photos/hp-hd660s2-seller-0.b64",
+            "photos/hp-hd660s2-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-hd660s2-product.b64",
+          "description": "Sennheiser HD 660S2 שמורות, שימוש ביתי, עם כבל 6.35 מ״מ, כבל מאוזן 4.4 מ״מ ומתאם. איסוף מכפר סבא או תל אביב. חדשות כ־599$.",
+          "suggestedOpeningPriceIls": 1200,
+          "museNote": "הכי נעימות למוזיקה לאורך זמן: חמות, באס עמוק יותר מה־HD 650, ווקאל מצוין. אבל הבמה אינטימית יחסית — פחות עומק ופחות אימג׳ינג לגיימינג מה־LCD-X וה־DT 1990. 300 אוהם, צריך מגבר. שים לב: בתמונת המוכר הכריות נראות חומות — לוודא שזה באמת 660S2 ולא 650. לפתוח ב־1,200 ₪.",
+          "draftMessage": "היי, ה־HD 660S2 עדיין זמינות? אפשר תמונה של הכיתוב על האוזניות לוודא דגם, ומה מצב הכריות? תוכל לעשות 1,200 ₪? תודה!"
+        },
+        {
+          "rank": 4,
+          "id": "1583589793259525",
+          "title": "Focal Elex",
+          "priceIls": 999,
+          "location": "ירושלים",
+          "condition": "משומש · כמו חדש",
+          "url": "https://www.facebook.com/marketplace/item/1583589793259525",
+          "distanceFromMazkeretKm": 55,
+          "distanceFromTelAvivKm": 65,
+          "sellerPhotos": [
+            "photos/hp-elex-seller-0.b64",
+            "photos/hp-elex-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-elex-product.b64",
+          "description": "Focal Elex במצב מצוין, עם קופסה מקורית, שני כבלים (מאוזן ורגיל), מתאם וניירת. המודעה מאוגוסט ועדיין לא נמכרה.",
+          "suggestedOpeningPriceIls": 850,
+          "museNote": "פאנץ׳ דינמי מעולה למוזיקה — באס הדוק וחי, קל להנעה מהמחשב בלי מגבר. הבמה צנועה יחסית, אז לגיימינג פחות מרשימה מהשניים הראשונים. מודעה תקועה מאוגוסט = כוח מיקוח. לפתוח ב־850 ₪.",
+          "draftMessage": "היי, ה־Focal Elex עדיין זמינות? מה מצב הכריות והקשת? תוכל לעשות 850 ₪? תודה!"
+        },
+        {
+          "rank": 5,
+          "id": "1647879520338768",
+          "title": "Sennheiser HD 650 (סגורות באריזה)",
+          "priceIls": 1100,
+          "location": "פתח תקווה",
+          "condition": "חדש · אריזה סגורה",
+          "url": "https://www.facebook.com/marketplace/item/1647879520338768",
+          "distanceFromMazkeretKm": 34,
+          "distanceFromTelAvivKm": 13,
+          "sellerPhotos": [
+            "photos/hp-hd650-seller-0.b64",
+            "photos/hp-hd650-seller-1.b64"
+          ],
+          "productPhoto": "photos/hp-hd650-product.b64",
+          "description": "Sennheiser HD 650 חדשות לגמרי באריזה סגורה שלא נפתחה. המוכר אומר שבחנויות בארץ כ־1,600 ₪ ומעלה. המודעה מאוקטובר.",
+          "suggestedOpeningPriceIls": 950,
+          "museNote": "קלאסיקה חמה ונעימה למוזיקה, ובאריזה סגורה ב־1,100 ₪ זה מחיר טוב. אבל במה צרה ועומק מוגבל לגיימינג, ו־300 אוהם דורש מגבר. מתאימה אם מוזיקה חשובה לך יותר מהגיימינג. לפתוח ב־950 ₪.",
+          "draftMessage": "היי, ה־HD 650 עדיין זמינות והאריזה באמת סגורה? תוכל לעשות 950 ₪? יכול להגיע לפתח תקווה. תודה!"
+        }
+      ]
     }
   ]
 }
