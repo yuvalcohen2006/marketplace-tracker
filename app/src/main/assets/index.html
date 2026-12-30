@@ -109,10 +109,10 @@ async function detail(w,b,idx){
   const info=el.querySelector(".info");
   const rows=[];
   if(b){
-    const dist=[];
-    if(b.distanceFromMazkeretKm!=null)dist.push("כ־"+b.distanceFromMazkeretKm+" ק״מ ממזכרת בתיה");
-    if(b.distanceFromTelAvivKm!=null)dist.push("כ־"+b.distanceFromTelAvivKm+" ק״מ מתל אביב");
-    rows.push(["📍","מיקום",[b.location,b.condition,dist.join(" · ")].filter(Boolean).join("\n")]);
+    const loc=[b.location];
+    if(b.distanceFromMazkeretKm!=null)loc.push("כ־"+b.distanceFromMazkeretKm+" ק״מ ממזכרת בתיה");
+    if(b.distanceFromTelAvivKm!=null)loc.push("כ־"+b.distanceFromTelAvivKm+" ק״מ מתל אביב");
+    rows.push(["📍","מיקום",loc.filter(Boolean).join("\n")]);
     if(b.description)rows.push(["📝","תיאור",b.description]);
     else if(b.note)rows.push(["📝","תיאור",b.note]);
     if(b.suggestedOpeningPriceIls!=null||b.museNote)
