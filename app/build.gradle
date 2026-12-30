@@ -6,9 +6,26 @@ android {
         applicationId "com.yuval.marketplacetracker"
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "1.1"
     }
     buildTypes { release { minifyEnabled false } }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
+
+// Launcher icon is stored as base64 text (app/icon.b64) and decoded into
+// mipmap resources before the build, since the repo is pushed as text only.
+tasks.register("decodeLauncherIcon") {
+    def b64File = layout.projectDirectory.file("icon.b64")
+    def outDir = layout.projectDirectory.dir("src/main/res/mipmap-xxxhdpi")
+    inputs.file(b64File)
+    outputs.files(outDir.file("ic_launcher.png"), outDir.file("ic_launcher_round.png"))
+    doLast {
+        def bytes = java.util.Base64.decoder.decode(b64File.asFile.text.trim())
+        def dir = outDir.asFile
+        dir.mkdirs()
+        new File(dir, "ic_launcher.png").bytes = bytes
+        new File(dir, "ic_launcher_round.png").bytes = bytes
+    }
+}
+tasks.named("preBuild") { dependsOn("decodeLauncherIcon") }
