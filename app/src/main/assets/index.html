@@ -17,7 +17,7 @@ header{padding:28px 20px 8px;font-size:28px;font-weight:800;letter-spacing:-.5px
 .grow{flex:1}
 .chev{color:#c7c7cc;font-size:22px}
 #detail{display:none;padding:0 16px 40px}
-.back{margin:14px 0;border:1px solid rgba(0,0,0,.07);background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 4px 16px rgba(0,0,0,.08),inset 0 1px 0 #fff;border-radius:999px;padding:9px 18px;font-size:15px;font-weight:600;cursor:pointer}
+.back{margin:14px 0;width:44px;height:44px;border:1px solid rgba(0,0,0,.07);background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 4px 16px rgba(0,0,0,.08),inset 0 1px 0 #fff;border-radius:50%;font-size:24px;line-height:1;color:#111;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 3px}
 .square{position:relative;width:100%;max-width:520px;aspect-ratio:1;margin:6px auto;border-radius:26px;overflow:hidden;background:#f2f2f7;touch-action:none;user-select:none}
 .square img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 #prodImg{clip-path:inset(0 0 0 50%)}
@@ -30,8 +30,18 @@ header{padding:28px 20px 8px;font-size:28px;font-weight:800;letter-spacing:-.5px
 .dot.on{background:#111}
 h2{font-size:24px;margin:14px 4px 2px}
 .price{font-size:34px;font-weight:800;letter-spacing:-1px;margin:0 4px}
-.meta{color:#636366;margin:6px 4px;line-height:1.55;font-size:15px}
-.open{display:block;text-align:center;margin:18px 4px;padding:15px;border-radius:999px;background:rgba(0,122,255,.85);color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 8px 24px rgba(0,122,255,.35),inset 0 1px 0 rgba(255,255,255,.5);backdrop-filter:blur(12px)}
+.info{margin:16px 4px 0;border-radius:24px;background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.06);box-shadow:0 8px 28px rgba(0,0,0,.07),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(1.6);overflow:hidden}
+.irow{display:flex;gap:12px;padding:14px 16px;border-bottom:1px solid rgba(0,0,0,.05)}
+.irow:last-child{border-bottom:none}
+.irow .ic{font-size:17px;width:24px;text-align:center;flex:none}
+.irow .lb{color:#8a8a8e;font-size:12px;font-weight:700;margin-bottom:2px}
+.irow .vl{font-size:15px;line-height:1.5;color:#1c1c1e}
+.irow .vl b{font-size:17px}
+.draft{margin:16px 4px 0}
+.draft .lb{color:#8a8a8e;font-size:12px;font-weight:700;margin:0 6px 8px}
+textarea{width:100%;min-height:96px;resize:vertical;border:1px solid rgba(0,0,0,.07);border-radius:20px;background:rgba(255,255,255,.7);backdrop-filter:blur(16px) saturate(1.6);box-shadow:0 4px 16px rgba(0,0,0,.06),inset 0 1px 0 #fff;padding:14px 16px;font:inherit;font-size:15px;line-height:1.5;color:#111;outline:none}
+.open{display:block;width:calc(100% - 8px);text-align:center;margin:14px 4px 0;padding:15px;border:none;border-radius:999px;background:rgba(0,122,255,.85);color:#fff;font-weight:700;font-size:16px;font-family:inherit;cursor:pointer;box-shadow:0 8px 24px rgba(0,122,255,.35),inset 0 1px 0 rgba(255,255,255,.5);backdrop-filter:blur(12px)}
+.hint{text-align:center;color:#8a8a8e;font-size:12px;margin:8px 4px 0}
 .other{margin:10px 4px;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.06);box-shadow:0 6px 20px rgba(0,0,0,.06);cursor:pointer}
 .other b{font-size:17px}
 </style>
@@ -85,17 +95,46 @@ async function detail(w,b,idx){
   document.getElementById("listView").style.display="none";
   const el=document.getElementById("detail");el.style.display="block";
   const sellers=(b&&b.sellerPhotos)||[];
-  el.innerHTML='<button class="back">› חזרה</button>'+
+  el.innerHTML='<button class="back" aria-label="חזרה">›</button>'+
     '<div class="square" id="sq"><img id="sellImg" alt=""><img id="prodImg" alt="">'+
     '<span class="tag l">מוכר</span><span class="tag r">מוצר</span><div id="line"></div><div id="handle">⇄</div></div>'+
-    '<div class="dots"></div><h2></h2><div class="price"></div><div class="meta"></div>'+
-    (b?'<a class="open" target="_blank" rel="noopener">פתח מודעה</a>':"")+'<div id="others"></div>';
+    '<div class="dots"></div><h2></h2><div class="price"></div><div class="info"></div>'+
+    (b?'<div class="draft"><div class="lb">הודעה למוכר</div><textarea id="draftMsg"></textarea></div>'+
+    '<button class="open" id="sendBtn">העתק ופתח מודעה</button>'+
+    '<div class="hint">ההודעה תועתק — הדבק אותה בצ׳אט עם המוכר במרקטפלייס</div>':"")+'<div id="others"></div>';
   el.querySelector(".back").onclick=()=>{el.style.display="none";document.getElementById("listView").style.display="block";};
   el.querySelector("h2").textContent=w.title;
   el.querySelector(".price").textContent=b?fmt(b.priceIls):"מחפש…";
-  el.querySelector(".meta").textContent=[b?b.location+" · "+b.condition:"",w.criteria,b?b.note:""].filter(Boolean).join("\n");
-  el.querySelector(".meta").style.whiteSpace="pre-line";
-  if(b)el.querySelector(".open").href=b.url;
+  const info=el.querySelector(".info");
+  const rows=[];
+  if(b){
+    const dist=[];
+    if(b.distanceFromMazkeretKm!=null)dist.push("כ־"+b.distanceFromMazkeretKm+" ק״מ ממזכרת בתיה");
+    if(b.distanceFromTelAvivKm!=null)dist.push("כ־"+b.distanceFromTelAvivKm+" ק״מ מתל אביב");
+    rows.push(["📍","מיקום",[b.location,b.condition,dist.join(" · ")].filter(Boolean).join("\n")]);
+    if(b.description)rows.push(["📝","תיאור",b.description]);
+    else if(b.note)rows.push(["📝","תיאור",b.note]);
+    if(b.suggestedOpeningPriceIls!=null||b.museNote)
+      rows.push(["💬","הצעת פתיחה והדעה שלי",
+        [b.suggestedOpeningPriceIls!=null?"לפתוח ב־"+fmt(b.suggestedOpeningPriceIls):"",b.museNote||""].filter(Boolean).join("\n")]);
+  }else if(w.criteria)rows.push(["🔎","מה מחפשים",w.criteria]);
+  rows.forEach(([ic,lb,vl])=>{
+    const r=document.createElement("div");r.className="irow";
+    r.innerHTML='<div class="ic"></div><div class="grow"><div class="lb"></div><div class="vl"></div></div>';
+    r.querySelector(".ic").textContent=ic;
+    r.querySelector(".lb").textContent=lb;
+    const v=r.querySelector(".vl");v.style.whiteSpace="pre-line";v.textContent=vl;
+    info.appendChild(r);
+  });
+  if(b){
+    const ta=el.querySelector("#draftMsg");
+    ta.value=b.draftMessage||("היי, ה"+w.title+" עדיין זמין? תודה!");
+    el.querySelector("#sendBtn").onclick=async()=>{
+      try{await navigator.clipboard.writeText(ta.value);}
+      catch(e){ta.select();document.execCommand("copy");}
+      window.open(b.url,"_blank");
+    };
+  }
   const sq=el.querySelector("#sq"),sell=el.querySelector("#sellImg"),prod=el.querySelector("#prodImg"),
         line=el.querySelector("#line"),handle=el.querySelector("#handle");
   async function setSeller(i){
