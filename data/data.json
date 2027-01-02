@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:30:19+02:00",
+  "updatedAt": "2027-01-02T12:50:02+02:00",
   "wants": [
     {
       "criteria": "חדש לגמרי, לא משומש · מידה M או L · בטנת פליז/צמר מבפנים · עד 200 ₪ · אזור המרכז, עד כ־40 ק״מ ממזכרת בתיה · לחבר",
@@ -143,22 +143,23 @@
         },
         {
           "rank": 4,
-          "id": "846181938522736",
-          "title": "focal bathys",
-          "priceIls": 2400,
+          "id": "27578995228464299",
+          "title": "אוזניות focal bathys כמו חדשות",
+          "priceIls": 2000,
           "location": "תל אביב - יפו",
           "condition": "משומש · כמו חדש",
           "distanceFromMazkeretKm": 35,
           "distanceFromTelAvivKm": 3,
           "sellerPhotos": [
-            "photos/hp-bathys-seller-0.b64"
+            "photos/hp-bathys-tlv-seller-0.b64",
+            "photos/hp-bathys-tlv-seller-1.b64"
           ],
           "productPhoto": "photos/hp-bathys-product.b64",
-          "description": "Focal Bathys במצב מעולה, עם הקייס המקורי. אוזניות ה־ANC האודיופיליות של Focal (799$ בחו״ל).",
-          "suggestedOpeningPriceIls": 2100,
-          "museNote": "האלחוטיות הכי \"אודיופיליות\" כאן אחרי ה־Px8 S2: סאונד Focal דינמי ומפורט, ויתרון גדול לגיימינג — חיבור USB-C עם DAC פנימי 24-bit, כלומר חוטי בלי דיליי ובלי מגבר. ANC טוב אבל לא ברמת סוני. לפתוח ב־2,100 ₪.",
-          "draftMessage": "היי, ה־Focal Bathys עדיין זמינות? מה מצב הכריות והסוללה, ויש קבלה? תוכל לעשות 2,100 ₪? יכול להגיע לתל אביב. תודה!",
-          "url": "https://www.facebook.com/marketplace/item/846181938522736"
+          "description": "Focal Bathys בצבע Dune, כמו חדשות, עם הקייס המקורי. עלו היום (2.1.2027) ב־2,000 ₪ בתל אביב — 400 ₪ פחות מה־Bathys הקודמות שהיו ברשימה.",
+          "suggestedOpeningPriceIls": 1800,
+          "museNote": "אותו דגם כמו ה־Bathys הקודמות אבל 400 ₪ פחות, תמונות מוכר מצוינות וברורות — נראות באמת כמו חדשות בקייס. סאונד Focal דינמי ומפורט, ולגיימינג חיבור USB-C עם DAC פנימי = חוטי בלי דיליי ובלי מגבר; אלחוטי יהיה דיליי. עדיין מתחת ל־LCD-X בעומק וב־Px8 S2 החדשות בנהריה, אבל זו האלחוטית הכי משתלמת קרוב אליך. לפתוח ב־1,800 ₪.",
+          "draftMessage": "היי, ה־Focal Bathys עדיין זמינות? מה מצב הכריות והסוללה, ויש קבלה/אחריות? תוכל לעשות 1,800 ₪? יכול להגיע לתל אביב לאסוף. תודה!",
+          "url": "https://www.facebook.com/marketplace/item/27578995228464299"
         },
         {
           "rank": 5,
